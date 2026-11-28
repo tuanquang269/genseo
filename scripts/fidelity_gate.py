@@ -124,7 +124,11 @@ COLLECT_JS = r"""(cfg) => {
   const out = []; let idx = 0;
   const walk = (el, depth) => {
     if (SKIP.has(el.tagName)) return;
-    const cs = getComputedStyle(el), r = el.getBoundingClientRect();
+    const cs = getComputedStyle(el), closed = el.closest('details:not([open])');
+    const summary = closed && closed.querySelector(':scope > summary');
+    // Closed disclosure content has no painted box; Chromium can retain its old layout cache.
+    const hidden = closed && el !== closed && !(summary && summary.contains(el));
+    const r = hidden ? new DOMRect() : el.getBoundingClientRect();
     el.setAttribute('data-fg', String(idx));
     const node = { k: 'el', i: idx++, d: depth, tag: tagOf(el), cls: cleanCls(el), path: pathOf(el), attrs: {}, cs: {}, ps: {},
       box: { x: r.left + sx, y: (!el.getClientRects().length || (r.width === 0 && r.height === 0)) ? 0 : (el.closest('.stick') ? r.top : r.top + sy - top0), w: r.width, h: r.height }, own: '' };  // lane C: display:none boxes and fixed bars have no place in the region (their y depended on the store header height)
@@ -1066,6 +1070,8 @@ def evaluate(tpl, live, out, sid, width, kind, simulate, pair_strict=False):
 
 CONTROLS = [
     ("clean copy (negative control: must PASS)", None, "pass", None),
+    ("closed FAQ layout cache (must PASS)", "() => { for (const d of document.querySelectorAll('.faq details:not([open])')) { d.open = true; d.querySelector('div').getBoundingClientRect(); d.open = false; } }", "pass", None),
+    ("closed FAQ font change still fails", "() => { const d = document.querySelector('.faq details:not([open]) > div'); d.style.fontSize = '99px'; }", "styles", (".faq", "font-size", None, None)),
     ("1 h2 margin-top 48px instead of 56px", "() => { document.querySelectorAll('h2').forEach(h => h.style.marginTop = '48px'); }", "styles", ("h2", "margin-top", "56px", "48px")),
     ("2 one word bolded", "() => { const p = document.querySelector('.answer p:last-child'); p.innerHTML = p.innerHTML.replace(/\\b(cotton)\\b/, '<b>$1</b>'); }", "dom", None),
     ("3 hero ratio 4:5 instead of 4:3", "() => { const i = document.querySelector('.hero img'); i.style.aspectRatio = '4/5'; }", "pixel+styles", ("img", "aspect-ratio", "4 / 3", "4 / 5")),
