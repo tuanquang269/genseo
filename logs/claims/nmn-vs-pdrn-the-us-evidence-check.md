@@ -1,6 +1,6 @@
 # NMN vs PDRN — factual-claim check
 
-Checked 2026-11-28. Research abstracts fetched through Europe PMC core API, not full texts. Product JSON fetched live. No head-to-head superiority claim; no dosing recommendation. Repeated claims in table/FAQ map to these same entries.
+Checked 2026-11-28; re-fetched and reconfirmed all 16 claims on 2026-11-29 (Europe PMC abstracts and live product JSON: 7999 cents, available=true). Research abstracts fetched through Europe PMC core API, not full texts. Product JSON fetched live. No head-to-head superiority claim; no dosing recommendation. Repeated claims in table/FAQ map to these same entries.
 
 Claim | Source URL | fetched+confirmed Y/N
 --- | --- | ---

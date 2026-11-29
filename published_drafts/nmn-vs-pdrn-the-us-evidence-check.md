@@ -1,9 +1,4 @@
-# NMN vs PDRN: The US Evidence Check
-<!-- meta_description: NMN vs PDRN in the US: compare oral supplement research with skin-treatment evidence, route differences, and a $79.99 NMN option. Check before buying. -->
-
 NMN vs PDRN is not a like-for-like choice: oral NMN research examines NAD-related outcomes, while PDRN research concerns DNA-derived preparations and tissue responses. For buyers in the US, match the evidence to the exact route and goal. Neither a supplement label nor a skin-treatment study establishes that one replaces the other.
-
-![Adult in a reading alcove beside the reference-matched AgeAura NMN and TMG bottle](/Users/kevinkreative/genseo/tmp_images/nmn-vs-pdrn-the-us-evidence-check/hero.webp)
 
 ## What is the difference between NMN and PDRN?
 
@@ -37,7 +32,7 @@ The investigators reported no adverse effects related to test-substance consumpt
 
 Use a simple reading habit: write down the primary outcome before reading the conclusion. Then separate secondary outcomes, biomarkers, and outcomes you personally care about. If your goal is visible skin improvement, ask for a study that actually measured that goal rather than assuming a blood-marker change answers it.
 
-![Adult reviewing a notebook in a sunroom with the AgeAura bottle standing on the table](/Users/kevinkreative/genseo/tmp_images/nmn-vs-pdrn-the-us-evidence-check/sunroom-decision.webp)
+![Adult reviewing a notebook in a sunroom with the AgeAura bottle standing on the table](https://cdn.shopify.com/s/files/1/0810/1563/6283/files/sunroom-resumed.webp?v=1795912921)
 
 ## What does PDRN evidence mean for skincare?
 
@@ -61,7 +56,7 @@ A useful consultation question is: “Which study matches the product and route 
 
 This checklist does not tell you to buy either option. It makes unsupported comparisons easier to spot. You can apply it to a sales page, a consultation, or a paper without needing to decide which molecule has the more impressive-sounding mechanism.
 
-![Adult forearms organizing blank research cards beside a closed laptop](/Users/kevinkreative/genseo/tmp_images/nmn-vs-pdrn-the-us-evidence-check/research-notes.webp)
+![Adult forearms organizing blank research cards beside a closed laptop](https://cdn.shopify.com/s/files/1/0810/1563/6283/files/research-notes_9ee81e4a-ce2f-4115-a21b-43e58b421292.webp?v=1795912926)
 
 ## Where can you buy AgeAura NMN in the US?
 
@@ -83,7 +78,7 @@ The [Wellness Nest best-seller collection](https://wellnessnest.co/collections/b
 
 Include current medicines, supplements, allergies, pregnancy or breastfeeding status, and relevant medical history in that discussion. Ask about the actual formulation rather than only naming an ingredient family. For a procedure, ask who performs it, what follow-up is offered, and whom to contact if something goes wrong. Do not change prescribed care on the basis of this shopping comparison.
 
-![Hands folding a cotton washcloth beside a bathroom sink without cosmetic products](/Users/kevinkreative/genseo/tmp_images/nmn-vs-pdrn-the-us-evidence-check/skincare-check.webp)
+![Hands folding a cotton washcloth beside a bathroom sink without cosmetic products](https://cdn.shopify.com/s/files/1/0810/1563/6283/files/skincare-check.webp?v=1795912932)
 
 These are illustrative AI-generated lifestyle images, not trial participants, clinical photographs, or evidence of product results. The comparison is based on the cited research abstracts and the live product listing, not a hands-on efficacy test.
 
