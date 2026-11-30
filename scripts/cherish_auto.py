@@ -83,8 +83,46 @@ def shell_owned(page):
         pick = re.search(r'<div class="pick"[^>]*>.*?<b>(.*?)</b>.*?<a class="btn" href="(/products/[a-z0-9-]+)"', page, re.S)
         if pick:
             page = page.replace('</body>', f'<div class="stick" id="stick" aria-hidden="true"><b>{pick.group(1)}</b><a class="btn" href="{pick.group(2)}" tabindex="-1">See it</a></div>\n</body>', 1)
-    return page
+    # These fields are plain text or product handles in journal_fields, not HTML/URLs.
+    from journal_fields import norm
+    def shell_fragment(match):
+        fragment = re.sub(
+            r'(<a\b[^>]*href=")(?:https://thecherishcompany\.com)?(/products/[a-z0-9-]+)(?:[?#][^"]*)?(")',
+            r'\1\2\3', match.group(0))
+        if fragment.startswith('<section'):
+            fragment = re.sub(r'(<h2\b[^>]*>.*?</h2>\s*<p\b[^>]*>)(.*?)(</p>)',
+                              lambda m: m[1] + html.escape(norm(m[2]), quote=False) + m[3],
+                              fragment, count=1, flags=re.S)
+        if fragment.startswith('<div'):
+            fragment = re.sub(r'(<a\b[^>]*class="btn"[^>]*>).*?(</a>)',
+                              r'\1See it\2', fragment, count=1, flags=re.S)
+        return fragment
+    page = re.sub(r'<aside\b[^>]*class="rail"[^>]*>.*?</aside>|<section\b[^>]*class="band"[^>]*>.*?</section>|<div\b[^>]*class="stick"[^>]*>.*?</div>', shell_fragment, page, flags=re.S)
+    def publisher_url(match):
+        graph = json.loads(match.group(1))
+        for node in graph.get('@graph', []):
+            if node.get('@type') == 'BlogPosting' and isinstance(node.get('publisher'), dict):
+                node['publisher'].setdefault('url', '')
+        return '<script type="application/ld+json">' + json.dumps(graph) + '</script>'
+    return re.sub(r'<script type="application/ld\+json">(.*?)</script>', publisher_url, page, flags=re.S)
 
+def shell_contract_self_test():
+    from bs4 import BeautifulSoup
+    page = ('<article><a href="/products/socks?variant=1">Keep body link</a></article>'
+            '<aside class="rail"><div class="pick"><a class="btn" href="/products/socks?variant=1">Socks</a></div></aside>'
+            '<section class="band"><h2>Pick</h2><p>Read <a href="/collections/all">more</a> today.</p></section>'
+            '<div class="stick"><a class="btn" href="https://thecherishcompany.com/products/socks">See socks</a></div>'
+            '<script type="application/ld+json">{"@graph":[{"@type":"BlogPosting","publisher":{"name":"Cherish"}}]}</script>')
+    out = shell_owned(page)
+    soup = BeautifulSoup(out, 'html.parser')
+    assert soup.article.a['href'] == '/products/socks?variant=1'
+    assert soup.select_one('aside a')['href'] == '/products/socks'
+    assert soup.select_one('section p').get_text() == 'Read more today.'
+    assert not soup.select_one('section p a')
+    assert soup.select_one('.stick a').get_text() == 'See it'
+    assert json.loads(soup.script.string)['@graph'][0]['publisher']['url'] == ''
+    assert shell_owned(out) == out
+    print('shell contract self-test PASS')
 
 def gate_page(page, template, title=None):
     """The fidelity gate's truth page: the writer's filled template with the approved CSS and the approved sticky-bar script
