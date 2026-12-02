@@ -2723,7 +2723,7 @@ Blog 104008483131, publish `--live`. Images: people lane. Run persona_picker.py 
   - **Author:** roster.json byline — exact name + bio resolved at write time; never invent a person, reviewer or credential
   - **Dedup note:** probiotic + versus checked 2026-12-01 against 231 live articles (blog listing + sitemap + Atom + local caches) and all 203 tickets in this file; STEP 0 re-checks at write time
 
-- [ ] **#MB1201-2 — creatine gummies vs beta alanine** — `Creatine Gummies vs Beta-Alanine (US 2026)`
+- [DONE 2026-12-02 https://wellnessnest.co/blogs/news/creatine-gummies-vs-beta-alanine-us-verdict] **#MB1201-2 — creatine gummies vs beta alanine** — `Creatine Gummies vs Beta-Alanine (US 2026)`
   - **Primary keyword:** `creatine gummies vs beta alanine` · **Secondary:** creatine or beta alanine, is creatine better than beta alanine
   - **Search intent:** gym-goer choosing between creatine and beta-alanine
   - **Template:** COMPARISON · **Gate:** topic_fitness REVIEW [covered-segment] → allowed under Kevin's standing greenlight for mined queues (2026-08-13) · STEP 0: suggest.json 0 article matches (2026-12-01 15:41 ICT)
