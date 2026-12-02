@@ -2764,7 +2764,7 @@ Blog 104008483131, publish `--live`. Images: people lane. Run persona_picker.py 
   - **Author:** roster.json byline — exact name + bio resolved at write time; never invent a person, reviewer or credential
   - **Dedup note:** probiotic + versus checked 2026-12-01 against 231 live articles (blog listing + sitemap + Atom + local caches) and all 203 tickets in this file; STEP 0 re-checks at write time
 
-- [ ] **#MB1201-5 — vaginal probiotics vs d mannose** — `Vaginal Probiotics vs D-Mannose (US 2026)`
+- [DONE 2026-12-02 https://wellnessnest.co/blogs/news/vaginal-probiotics-vs-d-mannose-the-us-check] **#MB1201-5 — vaginal probiotics vs d mannose** — `Vaginal Probiotics vs D-Mannose (US 2026)`
   - **Primary keyword:** `vaginal probiotics vs d mannose` · **Secondary:** probiotics or d mannose, is probiotics better than d mannose
   - **Search intent:** woman comparing probiotics with D-mannose
   - **Template:** COMPARISON · **Gate:** topic_fitness REVIEW [covered-segment] → allowed under Kevin's standing greenlight for mined queues (2026-08-13) · STEP 0: suggest.json 0 article matches (2026-12-01 15:41 ICT)
