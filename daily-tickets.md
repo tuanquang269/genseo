@@ -2693,3 +2693,87 @@ Blog 104008483131, publish `--live`. Images: people lane. Run persona_picker.py 
   - **Evidence to fetch & confirm (claims log):** every number, study and dose from a source fetched at write time — cut what you cannot confirm
   - **Author:** roster.json byline — exact name + bio resolved at write time; never invent a person, reviewer or credential
   - **Dedup note:** nmn + versus checked 2026-11-26 against 221 live articles (blog listing + sitemap + Atom + local caches) and all 198 tickets in this file; STEP 0 re-checks at write time
+
+# BATCH 2026-12-01 (refill_tickets.py — ids #MB1201-1…#MB1201-5)
+
+Built by `scripts/refill_tickets.py` at 2026-12-01 15:41 ICT from `templates/article-topic-bank.json` + `board/ideas.csv`
+(search volume: No data — GSC/Ads not used). Every ticket passed, against the live store at build time:
+brand_rules + `lint_tickets.py` · hero product live and in stock · not a covered topic (header rule 6) ·
+not already queued · not live (231 published articles: blog listing + sitemap + Atom + local caches; one article per brand + segment) ·
+`topic_fitness.py` strict on primary and title · STEP 0 suggest.json.
+A `topic_fitness` REVIEW [covered-segment] verdict is allowed under Kevin's standing greenlight for mined queues (2026-08-13).
+A topic is a brief, not copy: source every claim or cut it.
+
+**Rules for this batch:** from the 2026-10-08 batch rules — fan-out answers, a "Where to buy <product> in the US"
+section (live price, the ticket's product link only), roster.json byline only (never an invented person or
+credential), the logged fact-check pass (`logs/claims/<slug>.md`; delete unconfirmed claims), the brand gate.
+Blog 104008483131, publish `--live`. Images: people lane. Run persona_picker.py once. The hero is the picked face plus the real pack unless pick prints NO-FACE. One inline image uses that face. The other inline images have no recognizable face but still show a hand, forearm, or body cropped below the eyes. A no-face image is the fallback for one frame after a face refusal or two QC misses, not a batch-wide ban. The MacBook article plist sets `GENSEO_NO_FACE=0`, and that value does not switch the lane. Prices were read live at build time; re-check the PDP while writing.
+
+- [ ] **#MB1201-1 — vaginal probiotics vs yogurt** — `Vaginal Probiotics vs Yogurt (US 2026)`
+  - **Primary keyword:** `vaginal probiotics vs yogurt` · **Secondary:** is yogurt enough probiotics, yogurt vs probiotic supplement
+  - **Search intent:** woman asking whether eating yogurt gives the same vaginal-health benefit as a supplement
+  - **Template:** EDITORIAL · **Gate:** topic_fitness REVIEW [covered-segment] → allowed under Kevin's standing greenlight for mined queues (2026-08-13) · STEP 0: suggest.json 0 article matches (2026-12-01 15:41 ICT)
+  - **Hero product:** `/products/florafresh-vaginal-probiotics-gummies` (FloraFresh Vaginal Probiotics Gummies, $49.99, in stock 2026-12-01)
+  - **FloraFresh formula (Supplement Facts label, the source of truth):** per 2 gummies, Bacillus coagulans SNZ-1969 (spore-based) 1 billion CFU, Vitamin C 30 mg and pineapple fruit powder 100 mg (with bromelain); sweetened with maltitol and isomalt, so not sugar-free; label badges Allergen Free, Vegan, Halal, Gluten Free. Cite the Supplement Facts label, never the live PDP description or an older FloraFresh article (both repeat a wrong formula); a PDP/label mismatch is a gate failure.
+  - **Collection links (≥2, verify live):** `/collections/womens-essentials-collection` (contains it), `/collections/best-seller` (contains it)
+  - **Angle:** Compare strains and counts in typical US yogurt vs a targeted supplement, what studies show for vaginal flora, sugar content. Practical advice.
+  - **Fan-out answers to cover:** is yogurt enough for vaginal health; which yogurt has lactobacillus; does yogurt help bv; can you take both
+  - **Evidence to fetch & confirm (claims log):** Fetched human trials (PubMed/DOI) for BOTH sides at write time; our product panel and price only from the live PDP; no claim the source does not state.
+  - **Link, don't restate:** `/blogs/news/florafresh-vs-generic-probiotics-4-strain-facts-us-2026`, `/blogs/news/probiotics-for-bv-do-they-actually-work-us-2026`
+  - **Author:** roster.json byline — exact name + bio resolved at write time; never invent a person, reviewer or credential
+  - **Dedup note:** probiotic + versus checked 2026-12-01 against 231 live articles (blog listing + sitemap + Atom + local caches) and all 203 tickets in this file; STEP 0 re-checks at write time
+
+- [ ] **#MB1201-2 — creatine gummies vs beta alanine** — `Creatine Gummies vs Beta-Alanine (US 2026)`
+  - **Primary keyword:** `creatine gummies vs beta alanine` · **Secondary:** creatine or beta alanine, is creatine better than beta alanine
+  - **Search intent:** gym-goer choosing between creatine and beta-alanine
+  - **Template:** COMPARISON · **Gate:** topic_fitness REVIEW [covered-segment] → allowed under Kevin's standing greenlight for mined queues (2026-08-13) · STEP 0: suggest.json 0 article matches (2026-12-01 15:41 ICT)
+  - **Hero product:** `/products/fusiforce-creatine-gummies` (FusiForce Creatine Gummies, $79.99, in stock 2026-12-01)
+  - **Collection links (≥2, verify live):** `/collections/best-seller` (contains it), `/collections/mens-essential-collection` (contains it)
+  - **Angle:** Compare what each is, what human studies measured, and typical use. Who each suits and whether they pair. No disease claims.
+  - **Fan-out answers to cover:** can you take creatine and beta alanine together; which is better creatine or beta alanine; which works faster; who should take which
+  - **Evidence to fetch & confirm (claims log):** Fetched human trials (PubMed/DOI) for BOTH sides at write time; our product panel and price only from the live PDP; no claim the source does not state.
+  - **Link, don't restate:** `/blogs/news/creatine-gummies-vs-powder-which-should-you-actually-take`, `/blogs/news/do-creatine-gummies-expire-6-storage-facts-us-2026`
+  - **Author:** roster.json byline — exact name + bio resolved at write time; never invent a person, reviewer or credential
+  - **Dedup note:** creatine + versus checked 2026-12-01 against 231 live articles (blog listing + sitemap + Atom + local caches) and all 203 tickets in this file; STEP 0 re-checks at write time
+
+- [ ] **#MB1201-3 — vaginal probiotics vs prebiotics** — `Vaginal Probiotics vs Prebiotics (US 2026)`
+  - **Primary keyword:** `vaginal probiotics vs prebiotics` · **Secondary:** prebiotics or probiotics for vaginal health, probiotics vs prebiotics vs postbiotics
+  - **Search intent:** woman unsure whether she needs a probiotic, a prebiotic, or both
+  - **Template:** COMPARISON · **Gate:** topic_fitness REVIEW [covered-segment] → allowed under Kevin's standing greenlight for mined queues (2026-08-13) · STEP 0: suggest.json 0 article matches (2026-12-01 15:41 ICT)
+  - **Hero product:** `/products/florafresh-vaginal-probiotics-gummies` (FloraFresh Vaginal Probiotics Gummies, $49.99, in stock 2026-12-01)
+  - **FloraFresh formula (Supplement Facts label, the source of truth):** per 2 gummies, Bacillus coagulans SNZ-1969 (spore-based) 1 billion CFU, Vitamin C 30 mg and pineapple fruit powder 100 mg (with bromelain); sweetened with maltitol and isomalt, so not sugar-free; label badges Allergen Free, Vegan, Halal, Gluten Free. Cite the Supplement Facts label, never the live PDP description or an older FloraFresh article (both repeat a wrong formula); a PDP/label mismatch is a gate failure.
+  - **Collection links (≥2, verify live):** `/collections/womens-essentials-collection` (contains it), `/collections/best-seller` (contains it)
+  - **Angle:** Define each, what each does for gut and vaginal flora, food sources, and when a strain-specific probiotic matters. Link the strain facts page.
+  - **Fan-out answers to cover:** what is the difference between probiotics and prebiotics; do i need both; are postbiotics different; food sources of prebiotics
+  - **Evidence to fetch & confirm (claims log):** Fetched human trials (PubMed/DOI) for BOTH sides at write time; our product panel and price only from the live PDP; no claim the source does not state.
+  - **Link, don't restate:** `/blogs/news/florafresh-vs-generic-probiotics-4-strain-facts-us-2026`, `/blogs/news/probiotics-for-bv-do-they-actually-work-us-2026`
+  - **Author:** roster.json byline — exact name + bio resolved at write time; never invent a person, reviewer or credential
+  - **Dedup note:** probiotic + versus checked 2026-12-01 against 231 live articles (blog listing + sitemap + Atom + local caches) and all 203 tickets in this file; STEP 0 re-checks at write time
+
+- [ ] **#MB1201-4 — vaginal probiotics vs cranberry** — `Vaginal Probiotics vs Cranberry (US 2026)`
+  - **Primary keyword:** `vaginal probiotics vs cranberry` · **Secondary:** probiotics or cranberry, is probiotics better than cranberry
+  - **Search intent:** woman comparing vaginal probiotics with cranberry for urinary and vaginal health
+  - **Template:** COMPARISON · **Gate:** topic_fitness REVIEW [covered-segment] → allowed under Kevin's standing greenlight for mined queues (2026-08-13) · STEP 0: suggest.json 0 article matches (2026-12-01 15:41 ICT)
+  - **Hero product:** `/products/florafresh-vaginal-probiotics-gummies` (FloraFresh Vaginal Probiotics Gummies, $49.99, in stock 2026-12-01)
+  - **FloraFresh formula (Supplement Facts label, the source of truth):** per 2 gummies, Bacillus coagulans SNZ-1969 (spore-based) 1 billion CFU, Vitamin C 30 mg and pineapple fruit powder 100 mg (with bromelain); sweetened with maltitol and isomalt, so not sugar-free; label badges Allergen Free, Vegan, Halal, Gluten Free. Cite the Supplement Facts label, never the live PDP description or an older FloraFresh article (both repeat a wrong formula); a PDP/label mismatch is a gate failure.
+  - **Collection links (≥2, verify live):** `/collections/womens-essentials-collection` (contains it), `/collections/best-seller` (contains it)
+  - **Angle:** Compare what each is, what human studies measured, and typical use. Who each suits and whether they pair. No disease claims.
+  - **Fan-out answers to cover:** can you take probiotics and cranberry together; which is better probiotics or cranberry; which works faster; who should take which
+  - **Evidence to fetch & confirm (claims log):** Fetched human trials (PubMed/DOI) for BOTH sides at write time; our product panel and price only from the live PDP; no claim the source does not state.
+  - **Link, don't restate:** `/blogs/news/how-to-take-vaginal-probiotics-in-the-us`, `/blogs/news/are-vaginal-probiotics-worth-it-40-99-us-check-2026`
+  - **Author:** roster.json byline — exact name + bio resolved at write time; never invent a person, reviewer or credential
+  - **Dedup note:** probiotic + versus checked 2026-12-01 against 231 live articles (blog listing + sitemap + Atom + local caches) and all 203 tickets in this file; STEP 0 re-checks at write time
+
+- [ ] **#MB1201-5 — vaginal probiotics vs d mannose** — `Vaginal Probiotics vs D-Mannose (US 2026)`
+  - **Primary keyword:** `vaginal probiotics vs d mannose` · **Secondary:** probiotics or d mannose, is probiotics better than d mannose
+  - **Search intent:** woman comparing probiotics with D-mannose
+  - **Template:** COMPARISON · **Gate:** topic_fitness REVIEW [covered-segment] → allowed under Kevin's standing greenlight for mined queues (2026-08-13) · STEP 0: suggest.json 0 article matches (2026-12-01 15:41 ICT)
+  - **Hero product:** `/products/florafresh-vaginal-probiotics-gummies` (FloraFresh Vaginal Probiotics Gummies, $49.99, in stock 2026-12-01)
+  - **FloraFresh formula (Supplement Facts label, the source of truth):** per 2 gummies, Bacillus coagulans SNZ-1969 (spore-based) 1 billion CFU, Vitamin C 30 mg and pineapple fruit powder 100 mg (with bromelain); sweetened with maltitol and isomalt, so not sugar-free; label badges Allergen Free, Vegan, Halal, Gluten Free. Cite the Supplement Facts label, never the live PDP description or an older FloraFresh article (both repeat a wrong formula); a PDP/label mismatch is a gate failure.
+  - **Collection links (≥2, verify live):** `/collections/womens-essentials-collection` (contains it), `/collections/best-seller` (contains it)
+  - **Angle:** Compare what each is, what human studies measured, and typical use. Who each suits and whether they pair. No disease claims.
+  - **Fan-out answers to cover:** can you take probiotics and d mannose together; which is better probiotics or d mannose; which works faster; who should take which
+  - **Evidence to fetch & confirm (claims log):** Fetched human trials (PubMed/DOI) for BOTH sides at write time; our product panel and price only from the live PDP; no claim the source does not state.
+  - **Link, don't restate:** `/blogs/news/how-to-take-vaginal-probiotics-in-the-us`, `/blogs/news/are-vaginal-probiotics-worth-it-40-99-us-check-2026`
+  - **Author:** roster.json byline — exact name + bio resolved at write time; never invent a person, reviewer or credential
+  - **Dedup note:** probiotic + versus checked 2026-12-01 against 231 live articles (blog listing + sitemap + Atom + local caches) and all 203 tickets in this file; STEP 0 re-checks at write time
